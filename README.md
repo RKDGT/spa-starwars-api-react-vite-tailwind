@@ -1,5 +1,17 @@
 Avanan – Hands-On Assignment
 
+## Up and Running
+
+```bash
+npm install
+
+npm run dev
+```
+
+Tech stack: React 19, Vite, TypeScript, Tailwind CSS v4
+
+---
+
 Requirement
 Create a Star Wars movies catalog using the API: https://swapi.info/
 Note: All requests must use HTTPS.
