@@ -1,5 +1,3 @@
 /* Starwars theme */
 
-:root {
-
-}
+@import "tailwindcss";
