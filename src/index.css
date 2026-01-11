@@ -1,3 +1,24 @@
-/* Starwars theme */
-
 @import "tailwindcss";
+
+@theme {
+  --color-saber-red: #ff0000;
+  --color-saber-blue: #0080ff;
+  --color-saber-green: #00ff00;
+  --color-saber-purple: #9400d3;
+  --color-saber-yellow: #ffe81f;
+  --color-sw-black: #000000;
+  --color-sw-dark: #0a0a0a;
+  --color-sw-gold: #ffd700;
+}
+
+:root {
+  @apply min-h-dvh bg-sw-black;
+}
+
+.font-starwars {
+  font-family: 'Star Wars', sans-serif;
+}
+
+.card-glow:hover {
+  box-shadow: 0 0 15px rgba(255, 232, 31, 0.3), inset 0 0 15px rgba(255, 232, 31, 0.1);
+}
